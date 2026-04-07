@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Skillswap/static/css/main.4f35f36e.css",
+    "main.js": "/Skillswap/static/js/main.a0af1c1c.js",
+    "index.html": "/Skillswap/index.html",
+    "main.4f35f36e.css.map": "/Skillswap/static/css/main.4f35f36e.css.map",
+    "main.a0af1c1c.js.map": "/Skillswap/static/js/main.a0af1c1c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f35f36e.css",
+    "static/js/main.a0af1c1c.js"
+  ]
+}
